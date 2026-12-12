@@ -50,6 +50,7 @@ while True:
 
             else:
                 print("invalid input check your spelling and enter again")
+                
             
         #if bot chooses seissor
         if(bot==3):
