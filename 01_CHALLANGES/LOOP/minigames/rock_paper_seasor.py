@@ -3,8 +3,8 @@ win=0
 loose=0
 
 while True:
-
-    if(win<=3 or loose<=3):
+    print(win, loose)
+    if(loose<3 and win<3):
         bot= random.randint(1,3)
         player=input("What do you want to choose, Rock, Paper or seissor: ")
 
